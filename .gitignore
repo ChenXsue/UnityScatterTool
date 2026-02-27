@@ -19,3 +19,6 @@ Recordings/
 *.svd
 
 .DS_Store
+
+# Ignore Polytope Studio assets
+Assets/Polytope Studio/
